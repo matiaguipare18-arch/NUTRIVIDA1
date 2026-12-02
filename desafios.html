@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Desafíos diarios, semanales y mensuales de nutrición, frutas y ejercicio en NutriVida.">
+    <title>Desafíos Saludables | NutriVida</title>
+    <!-- Archivo CSS externo: contiene el 100% de los estilos del sitio -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Encabezado con logo y menú de opciones -->
+    <header class="encabezado">
+        <div class="contenedor barra">
+            <a class="marca" href="index.html">
+                <img src="img/logo.svg" alt="Logo de NutriVida" width="36" height="36">
+                NutriVida
+            </a>
+            <button type="button" class="menu-boton" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                <img src="img/iconos/list-blanco.svg" alt="" width="24" height="24">
+            </button>
+            <nav aria-label="Menú principal">
+                <ul class="menu" id="menuPrincipal">
+                    <li><a href="index.html"><img class="ico" src="img/iconos/house-door-blanco.svg" alt="" width="18" height="18"> Inicio</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="sub-boton" aria-haspopup="true" aria-expanded="false">
+                            <img class="ico" src="img/iconos/journal-text-blanco.svg" alt="" width="18" height="18"> Catálogo de Recetas <img class="ico" src="img/iconos/chevron-down-blanco.svg" alt="" width="18" height="18">
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="catalogo.html#catalogo">Catálogo general</a></li>
+                            <li><a href="receta.html?id=1">Visor de recetas</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="blog.html"><img class="ico" src="img/iconos/newspaper-blanco.svg" alt="" width="18" height="18"> Blog</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="sub-boton activo" aria-haspopup="true" aria-expanded="false">
+                            <img class="ico" src="img/iconos/heart-pulse-blanco.svg" alt="" width="18" height="18"> Vida saludable <img class="ico" src="img/iconos/chevron-down-blanco.svg" alt="" width="18" height="18">
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="vida-saludable.html">Vida saludable: resumen</a></li>
+                            <li><a href="efectos.html">Efectos: animación y transición</a></li>
+                            <li><a href="flexbox-mensajes.html">Consejos para una vida saludable</a></li>
+                            <li><a href="flexbox-frutas.html">Frutas y alimentos saludables</a></li>
+                            <li><a href="flexbox-rutinas.html">Rutinas de ejercicio en video</a></li>
+                            <li><a href="desafios.html" class="activo" aria-current="page">Desafíos diarios, semanales y mensuales</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="citas-virtuales.html"><img class="ico" src="img/iconos/reloj-blanco.svg" alt="" width="18" height="18"> Citas Virtuales</a></li>
+                    <li><a href="contacto.html"><img class="ico" src="img/iconos/envelope-blanco.svg" alt="" width="18" height="18"> Contacto y Alergias</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="encabezado-pagina">
+        <div class="contenedor">
+            <h1>Desafíos Diarios, Semanales y Mensuales</h1>
+            <p>Construye hábitos sostenibles en alimentación, frutas y movimiento paso a paso</p>
+        </div>
+    </div>
+
+    <main class="contenedor pagina">
+        <!-- Resumen de avance -->
+        <section class="panel" aria-labelledby="tituloAvance">
+            <h2 id="tituloAvance">Tu avance en los desafíos</h2>
+            <p class="texto-centro" id="resumenDesafios">0 de 9 desafíos marcados como completados.</p>
+            <div class="acciones">
+                <button type="button" id="reiniciarDesafios" class="btn-secundario">Reiniciar marcas</button>
+                <a href="catalogo.html" class="btn-cta">Ver recetas saludables</a>
+            </div>
+        </section>
+
+        <!-- 1. Desafíos diarios -->
+        <section class="panel" aria-labelledby="tituloDiarios">
+            <h2 id="tituloDiarios">1. Desafíos diarios</h2>
+            <p class="texto-centro">Pequeñas acciones que puedes aplicar hoy mismo en tu rutina.</p>
+
+            <div class="grid-3">
+                <article class="tarjeta-receta">
+                    <div class="imagen">
+                        <img src="img/alimento-frutas.svg" alt="Porción de fruta fresca diaria" width="480" height="300" loading="lazy">
+                    </div>
+                    <div class="cuerpo">
+                        <h3>2 porciones de fruta</h3>
+                        <p>Incluye frutas de temporada como manzana, mandarina, fresa, piña o pera durante el día.</p>
+                        <div class="acciones">
+                            <button type="button" class="btn-tabla" data-desafio="d1" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-receta">
+                    <div class="imagen">
+                        <img src="img/alimento-verduras.svg" alt="Verduras frescas en el plato" width="480" height="300" loading="lazy">
+                    </div>
+                    <div class="cuerpo">
+                        <h3>La mitad del plato verde</h3>
+                        <p>Acompaña tu almuerzo o cena con verduras frescas o salteadas para sumar fibra y micronutrientes.</p>
+                        <div class="acciones">
+                            <button type="button" class="btn-tabla" data-desafio="d2" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-receta">
+                    <div class="imagen">
+                        <img src="img/blog-proteina.svg" alt="Hidratación y actividad diaria" width="480" height="300" loading="lazy">
+                    </div>
+                    <div class="cuerpo">
+                        <h3>Agua y pausa activa</h3>
+                        <p>Mantén una botella de agua a la vista y haz al menos 15 minutos de movimiento o caminata.</p>
+                        <div class="acciones">
+                            <button type="button" class="btn-tabla" data-desafio="d3" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 2. Desafíos semanales -->
+        <section class="panel" aria-labelledby="tituloSemanales">
+            <h2 id="tituloSemanales">2. Desafíos semanales</h2>
+            <p class="texto-centro">Metas de 7 días para dar constancia a tu alimentación y entrenamiento.</p>
+
+            <div class="grid-3">
+                <article class="tarjeta-receta">
+                    <div class="cuerpo">
+                        <h3>3 rutinas de ejercicio</h3>
+                        <p>Completa al menos tres sesiones de las rutinas en video en casa durante la semana.</p>
+                        <div class="acciones">
+                            <a href="flexbox-rutinas.html" class="btn-secundario">Ver rutinas</a>
+                            <button type="button" class="btn-tabla" data-desafio="s1" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-receta">
+                    <div class="cuerpo">
+                        <h3>3 recetas del catálogo</h3>
+                        <p>Prepara tres platos saludables revisando sus calorías, proteínas, carbohidratos y grasas.</p>
+                        <div class="acciones">
+                            <a href="catalogo.html" class="btn-secundario">Ver catálogo</a>
+                            <button type="button" class="btn-tabla" data-desafio="s2" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-receta">
+                    <div class="cuerpo">
+                        <h3>Sin ultraprocesados entre comidas</h3>
+                        <p>Cambia snacks altos en azúcar o sodio por frutas, frutos secos permitidos o infusiones.</p>
+                        <div class="acciones">
+                            <a href="flexbox-frutas.html" class="btn-secundario">Ver frutas</a>
+                            <button type="button" class="btn-tabla" data-desafio="s3" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- 3. Desafíos mensuales -->
+        <section class="panel" aria-labelledby="tituloMensuales">
+            <h2 id="tituloMensuales">3. Desafíos mensuales</h2>
+            <p class="texto-centro">Objetivos de 30 días para consolidar un estilo de vida equilibrado.</p>
+
+            <div class="grid-3">
+                <article class="tarjeta-receta">
+                    <div class="cuerpo">
+                        <h3>Planificación semanal de comidas</h3>
+                        <p>Organiza tus menús y compras cada semana durante un mes para evitar improvisaciones.</p>
+                        <div class="acciones">
+                            <button type="button" class="btn-tabla" data-desafio="m1" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-receta">
+                    <div class="cuerpo">
+                        <h3>Registro de alérgenos y bienestar</h3>
+                        <p>Identifica qué alimentos te sientan mejor y mantén controlados los ingredientes que debes evitar.</p>
+                        <div class="acciones">
+                            <a href="contacto.html" class="btn-secundario">Ir a alergias</a>
+                            <button type="button" class="btn-tabla" data-desafio="m2" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="tarjeta-receta">
+                    <div class="cuerpo">
+                        <h3>Constancia y orientación</h3>
+                        <p>Sostén tus hábitos durante 30 días y agenda una revisión si necesitas ajustar tu plan.</p>
+                        <div class="acciones">
+                            <a href="citas-virtuales.html" class="btn-secundario">Citas virtuales</a>
+                            <button type="button" class="btn-tabla" data-desafio="m3" aria-pressed="false">Marcar completado</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <p class="flex-nota">Adapta cada desafío a tu ritmo y condiciones personales; si tienes alguna restricción médica o nutricional, consúltalo con un especialista.</p>
+    </main>
+
+    <!-- Pie de página con información, enlaces internos y botones a redes sociales -->
+    <footer class="pie">
+        <div class="contenedor">
+            <div class="pie-grid">
+                <div>
+                    <h3>NutriVida</h3>
+                    <p>Catálogo de salud y bienestar con recetas saludables, información nutricional y control de alérgenos.</p>
+                </div>
+                <div>
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo de Recetas</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="vida-saludable.html">Vida saludable</a></li>
+                        <li><a href="efectos.html">Efectos CSS</a></li>
+                        <li><a href="flexbox-mensajes.html">Consejos saludables</a></li>
+                        <li><a href="flexbox-frutas.html">Frutas y alimentos saludables</a></li>
+                        <li><a href="flexbox-rutinas.html">Rutinas de ejercicio en video</a></li>
+                        <li><a href="desafios.html">Desafíos Saludables</a></li>
+                        <li><a href="citas-virtuales.html">Citas Virtuales</a></li>
+                        <li><a href="contacto.html">Contacto y Alergias</a></li>
+                        <li><a href="reclamos.html">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Síguenos</h3>
+                    <div class="redes">
+                        <!-- Enlaces externos -->
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><img src="img/iconos/facebook-blanco.svg" alt="" width="20" height="20"></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/iconos/instagram-blanco.svg" alt="" width="20" height="20"></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><img src="img/iconos/youtube-blanco.svg" alt="" width="20" height="20"></a>
+                    </div>
+                </div>
+            </div>
+            <p class="derechos">&copy; 2026 NutriVida. Proyecto Taller de Programación Web.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

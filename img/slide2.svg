@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 600" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Ilustración de un bowl de avena con frutas">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0D2E20"/><stop offset="1" stop-color="#2F4A3B"/></linearGradient></defs>
+  <rect width="1600" height="600" fill="url(#g)"/>
+  <circle cx="1280" cy="120" r="260" fill="#fff" opacity=".06"/>
+  <circle cx="1450" cy="520" r="180" fill="#fff" opacity=".05"/>
+  <g transform="translate(980 150)">
+    <ellipse cx="210" cy="320" rx="225" ry="26" fill="#000" opacity=".18"/>
+    <path d="M10 200h400a200 200 0 0 1-400 0z" fill="#E3EEDF"/>
+    <ellipse cx="210" cy="200" rx="200" ry="38" fill="#FBD38D"/>
+    <circle cx="140" cy="190" r="22" fill="#B24A5A"/><circle cx="195" cy="180" r="20" fill="#1F6B45"/>
+    <circle cx="250" cy="192" r="22" fill="#B24A5A"/><circle cx="300" cy="182" r="18" fill="#1F6B45"/>
+    <path d="M330 120c40-20 70-10 90 20-40 20-70 10-90-20z" fill="#8FD19E"/>
+  </g>
+</svg>

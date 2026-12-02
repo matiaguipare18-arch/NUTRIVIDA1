@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Pollo a la plancha">
+  <rect width="480" height="300" fill="#14432F"/>
+  <circle cx="400" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <ellipse cx="240" cy="258" rx="150" ry="16" fill="#000" opacity=".18"/>
+  <circle cx="240" cy="150" r="105" fill="#F7FAF4"/><circle cx="240" cy="150" r="80" fill="#E3EEDF"/>
+  <path d="M185 140c8-32 60-44 90-18 24 20 12 58-20 64-38 7-78-14-70-46z" fill="#F08A24"/>
+  <circle cx="200" cy="190" r="13" fill="#2E9358"/><circle cx="222" cy="202" r="10" fill="#8FD19E"/><circle cx="285" cy="192" r="12" fill="#B24A5A"/>
+</svg>

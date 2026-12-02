@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Ilustración de círculos que crecen de tamaño">
+  <rect width="480" height="300" fill="#2F4A3B"/>
+  <circle cx="400" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <ellipse cx="240" cy="246" rx="190" ry="12" fill="#000" opacity=".18"/>
+  <circle cx="80"  cy="200" r="20" fill="#B9E4BE"/>
+  <circle cx="150" cy="190" r="32" fill="#7FBDBA"/>
+  <circle cx="240" cy="176" r="48" fill="#2E9358"/>
+  <circle cx="350" cy="158" r="68" fill="#FBD38D"/>
+  <path d="M60 90h360" stroke="#fff" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round" opacity=".6"/>
+  <path d="M410 78l16 12-16 12" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+</svg>

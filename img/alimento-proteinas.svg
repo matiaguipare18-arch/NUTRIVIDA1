@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Ilustración de huevo y legumbres">
+  <rect width="480" height="300" fill="#2F4A3B"/>
+  <circle cx="410" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <ellipse cx="240" cy="250" rx="160" ry="14" fill="#000" opacity=".2"/>
+  <ellipse cx="190" cy="165" rx="62" ry="78" fill="#F7FAF4"/><circle cx="190" cy="180" r="28" fill="#FBD38D"/>
+  <circle cx="320" cy="150" r="22" fill="#b08d57"/><circle cx="355" cy="178" r="20" fill="#F08A24"/><circle cx="318" cy="198" r="21" fill="#b08d57"/><circle cx="285" cy="176" r="19" fill="#F08A24"/>
+</svg>

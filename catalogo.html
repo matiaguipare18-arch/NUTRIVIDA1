@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Catálogo general y visor dinámico de recetas saludables.">
+    <title>Catálogo de Recetas Saludables | NutriVida</title>
+    <!-- Archivo CSS externo: contiene el 100% de los estilos del sitio -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head> 
+<body>
+    <!-- Encabezado con logo y menú de opciones -->
+    <header class="encabezado">
+        <div class="contenedor barra">
+            <a class="marca" href="index.html">
+                <img src="img/logo.svg" alt="Logo de NutriVida" width="36" height="36">
+                NutriVida
+            </a>
+            <button type="button" class="menu-boton" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                <img src="img/iconos/list-blanco.svg" alt="" width="24" height="24">
+            </button>
+            <nav aria-label="Menú principal">
+                <ul class="menu" id="menuPrincipal">
+                    <li><a href="index.html"><img class="ico" src="img/iconos/house-door-blanco.svg" alt="" width="18" height="18"> Inicio</a></li>
+                    <li class="desplegable"> 
+                        <button type="button" class="sub-boton activo" aria-haspopup="true" aria-expanded="false">
+                            <img class="ico" src="img/iconos/journal-text-blanco.svg" alt="" width="18" height="18"> Catálogo de Recetas <img class="ico" src="img/iconos/chevron-down-blanco.svg" alt="" width="18" height="18">
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="catalogo.html#catalogo">Catálogo general</a></li>
+                            <li><a href="receta.html?id=1">Visor de recetas</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="blog.html"><img class="ico" src="img/iconos/newspaper-blanco.svg" alt="" width="18" height="18"> Blog</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="sub-boton" aria-haspopup="true" aria-expanded="false">
+                            <img class="ico" src="img/iconos/heart-pulse-blanco.svg" alt="" width="18" height="18"> Vida saludable <img class="ico" src="img/iconos/chevron-down-blanco.svg" alt="" width="18" height="18">
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="vida-saludable.html">Vida saludable: resumen</a></li>
+                            <li><a href="efectos.html">Efectos: animación y transición</a></li>
+                            <li><a href="flexbox-mensajes.html">Consejos para una vida saludable</a></li>
+                            <li><a href="flexbox-frutas.html">Frutas y alimentos saludables</a></li>
+                            <li><a href="flexbox-rutinas.html">Rutinas de ejercicio en video</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacto.html"><img class="ico" src="img/iconos/envelope-blanco.svg" alt="" width="18" height="18"> Contacto y Alergias</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="encabezado-pagina">
+        <div class="contenedor">
+            <h1>Catálogo de Recetas Saludables</h1>
+            <p>Descubre recetas nutritivas y equilibradas</p>
+        </div>
+    </div>
+
+    <main class="contenedor pagina">
+        <section id="catalogo" class="panel">
+            <h2>Catálogo General</h2>
+            <div class="tabla-contenedor">
+                <table class="tabla-recetas">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Receta</th>
+                            <th>Calorías</th>
+                            <th>Proteínas</th>
+                            <th>Carbohidratos</th>
+                            <th>Grasas</th>
+                            <th>Ver</th>
+                        </tr>
+                    </thead>
+               
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td><img class="miniatura" src="img/receta1.svg" alt="" width="64" height="40"> Ensalada César Saludable</td>
+                            <td>320 kcal</td>
+                            <td>28.5 g</td>
+                            <td>18.2 g</td>
+                            <td>14.3 g</td>
+                            <td><a href="receta.html?id=1" class="btn-tabla"><img class="ico" src="img/iconos/eye-blanco.svg" alt="" width="18" height="18"> Ver receta</a></td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td><img class="miniatura" src="img/receta2.svg" alt="" width="64" height="40"> Avena con Frutas</td>
+                            <td>280 kcal</td>
+                            <td>9.5 g</td>
+                            <td>45.6 g</td>
+                            <td>7.8 g</td>
+                            <td><a href="receta.html?id=2" class="btn-tabla"><img class="ico" src="img/iconos/eye-blanco.svg" alt="" width="18" height="18"> Ver receta</a></td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td><img class="miniatura" src="img/receta3.svg" alt="" width="64" height="40"> Pollo a la Plancha</td>
+                            <td>350 kcal</td>
+                            <td>42 g</td>
+                            <td>12.5 g</td>
+                            <td>13.2 g</td>
+                            <td><a href="receta.html?id=3" class="btn-tabla"><img class="ico" src="img/iconos/eye-blanco.svg" alt="" width="18" height="18"> Ver receta</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página con información, enlaces internos y botones a redes sociales -->
+    <footer class="pie">
+        <div class="contenedor">
+            <div class="pie-grid">
+                <div>
+                    <h3>NutriVida</h3>
+                    <p>Catálogo de salud y bienestar con recetas saludables, información nutricional y control de alérgenos.</p>
+                </div>
+                <div>
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo de Recetas</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="vida-saludable.html">Vida saludable</a></li>
+                        <li><a href="efectos.html">Efectos CSS</a></li>
+                        <li><a href="flexbox-mensajes.html">Consejos saludables</a></li>
+                        <li><a href="flexbox-frutas.html">Frutas y alimentos saludables</a></li>
+                        <li><a href="flexbox-rutinas.html">Rutinas de ejercicio en video</a></li>
+                        <li><a href="contacto.html">Contacto y Alergias</a></li>
+                        <li><a href="reclamos.html">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Síguenos</h3>
+                    <div class="redes">
+                        <!-- Enlaces externos -->
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><img src="img/iconos/facebook-blanco.svg" alt="" width="20" height="20"></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/iconos/instagram-blanco.svg" alt="" width="20" height="20"></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><img src="img/iconos/youtube-blanco.svg" alt="" width="20" height="20"></a>
+                    </div>
+                </div>
+            </div>
+            <p class="derechos">&copy; 2026 NutriVida. Proyecto Taller de Programación Web.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

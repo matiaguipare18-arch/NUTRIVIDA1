@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Ensalada César saludable">
+  <rect width="480" height="300" fill="#2E9358"/>
+  <circle cx="400" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <ellipse cx="240" cy="228" rx="150" ry="16" fill="#000" opacity=".15"/>
+  <path d="M110 150h260a130 130 0 0 1-260 0z" fill="#F7FAF4"/>
+  <path d="M125 150c8-45 50-62 85-52 20-30 70-35 90-5 40-5 65 25 65 57z" fill="#14432F"/>
+  <path d="M160 150c0-28 22-40 44-36 8-20 44-22 55-3 26-3 42 14 40 39z" fill="#B9E4BE"/>
+  <circle cx="215" cy="128" r="10" fill="#FBD38D"/><circle cx="290" cy="130" r="9" fill="#FBD38D"/>
+</svg>

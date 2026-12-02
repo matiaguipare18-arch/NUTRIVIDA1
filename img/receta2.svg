@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Avena con frutas">
+  <rect width="480" height="300" fill="#2F4A3B"/>
+  <circle cx="400" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <ellipse cx="240" cy="228" rx="150" ry="16" fill="#000" opacity=".18"/>
+  <path d="M100 150h280a140 140 0 0 1-280 0z" fill="#E3EEDF"/>
+  <ellipse cx="240" cy="150" rx="140" ry="26" fill="#FBD38D"/>
+  <circle cx="190" cy="142" r="15" fill="#B24A5A"/><circle cx="235" cy="136" r="14" fill="#1F6B45"/>
+  <circle cx="282" cy="144" r="15" fill="#B24A5A"/>
+</svg>

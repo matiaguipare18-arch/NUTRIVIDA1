@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Ilustración de frutas">
+  <rect width="480" height="300" fill="#14432F"/>
+  <circle cx="410" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <ellipse cx="240" cy="250" rx="160" ry="14" fill="#000" opacity=".18"/>
+  <circle cx="190" cy="165" r="70" fill="#b24a5a"/><path d="M190 95c0-18 8-28 22-34" stroke="#8FD19E" stroke-width="8" stroke-linecap="round" fill="none"/><path d="M200 82c18-14 38-8 44 6-18 12-36 8-44-6z" fill="#8FD19E"/>
+  <circle cx="300" cy="190" r="52" fill="#F08A24"/><circle cx="300" cy="190" r="40" fill="#FBD38D" opacity=".6"/>
+</svg>

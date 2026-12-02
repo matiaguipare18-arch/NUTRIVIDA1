@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Ilustración de un bowl con líneas de movimiento">
+  <rect width="480" height="300" fill="#2F4A3B"/>
+  <circle cx="400" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <g stroke="#FBD38D" stroke-width="6" stroke-linecap="round" opacity=".85">
+    <path d="M40 120h70"/><path d="M20 150h90" opacity=".7"/><path d="M50 180h60" opacity=".5"/>
+  </g>
+  <ellipse cx="270" cy="236" rx="130" ry="14" fill="#000" opacity=".18"/>
+  <path d="M150 160h240a120 120 0 0 1-240 0z" fill="#E3EEDF"/>
+  <ellipse cx="270" cy="160" rx="120" ry="22" fill="#2E9358"/>
+  <path d="M270 150c-6-40 16-68 62-72 6 44-16 68-62 72z" fill="#FBD38D"/>
+  <path d="M270 150c0-32-16-52-48-58-6 32 16 52 48 58z" fill="#B9E4BE"/>
+</svg>

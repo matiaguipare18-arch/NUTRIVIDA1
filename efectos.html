@@ -1,0 +1,183 @@
+
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demostración de animaciones CSS (@keyframes), transiciones, transformaciones y eventos transitionend en NutriVida.">
+    <title>Efectos: Animación y Transición | NutriVida</title>
+    <!-- Archivo CSS externo: contiene el 100% de los estilos del sitio -->
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <!-- Encabezado con logo y menú de opciones -->
+    <header class="encabezado">
+        <div class="contenedor barra">
+            <a class="marca" href="index.html">
+                <img src="img/logo.svg" alt="Logo de NutriVida" width="36" height="36">
+                NutriVida
+            </a>
+            <button type="button" class="menu-boton" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Mostrar u ocultar el menú">
+                <img src="img/iconos/list-blanco.svg" alt="" width="24" height="24">
+            </button>
+            <nav aria-label="Menú principal">
+                <ul class="menu" id="menuPrincipal">
+                    <li><a href="index.html"><img class="ico" src="img/iconos/house-door-blanco.svg" alt="" width="18" height="18"> Inicio</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="sub-boton" aria-haspopup="true" aria-expanded="false">
+                            <img class="ico" src="img/iconos/journal-text-blanco.svg" alt="" width="18" height="18"> Catálogo de Recetas <img class="ico" src="img/iconos/chevron-down-blanco.svg" alt="" width="18" height="18">
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="catalogo.html#catalogo">Catálogo general</a></li>
+                            <li><a href="receta.html?id=1">Visor de recetas</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="blog.html"><img class="ico" src="img/iconos/newspaper-blanco.svg" alt="" width="18" height="18"> Blog</a></li>
+                    <li class="desplegable">
+                        <button type="button" class="sub-boton activo" aria-haspopup="true" aria-expanded="false">
+                            <img class="ico" src="img/iconos/heart-pulse-blanco.svg" alt="" width="18" height="18"> Vida saludable <img class="ico" src="img/iconos/chevron-down-blanco.svg" alt="" width="18" height="18">
+                        </button>
+                        <ul class="submenu">
+                            <li><a href="vida-saludable.html">Vida saludable: resumen</a></li>
+                            <li><a href="efectos.html" class="activo" aria-current="page">Efectos: animación y transición</a></li>
+                            <li><a href="flexbox-mensajes.html">Consejos para una vida saludable</a></li>
+                            <li><a href="flexbox-frutas.html">Frutas y alimentos saludables</a></li>
+                            <li><a href="flexbox-rutinas.html">Rutinas de ejercicio en video</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="contacto.html"><img class="ico" src="img/iconos/envelope-blanco.svg" alt="" width="18" height="18"> Contacto y Alergias</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="encabezado-pagina">
+        <div class="contenedor">
+            <h1>Efectos: Animación y Transición</h1>
+            <p>Interacciones dinámicas con CSS3 y eventos JavaScript</p>
+        </div>
+    </div>
+
+    <main class="contenedor pagina">
+        <!-- SECCIÓN 1: ANIMACIONES CON @KEYFRAMES Y BOTÓN REPETIR -->
+        <section class="panel">
+            <h2>1. Animaciones CSS (@keyframes)</h2>
+            <p class="texto-centro">Presiona el botón en cada tarjeta para reiniciar la animación mediante JavaScript.</p>
+
+            <div class="grid-3">
+                <!-- Animación 1: Rebote saludable -->
+                <article class="fx-tarjeta">
+                    <div class="fx-escenario">
+                        <div id="fxAnimRebote" class="fx-objeto fx-rebote">
+                            <img src="img/frutas/manzana.png" alt="Manzana animada" width="64" height="64">
+                        </div>
+                    </div>
+                    <h3>Rebote energético</h3>
+                    <p>Usa <code>@keyframes</code> con <code>translateY</code> y escala suave.</p>
+                    <button type="button" class="btn-cta" data-reiniciar="fxAnimRebote">Repetir animación</button>
+                </article>
+
+                <!-- Animación 2: Entrada lateral -->
+                <article class="fx-tarjeta">
+                    <div class="fx-escenario">
+                        <div id="fxAnimEntrada" class="fx-objeto fx-entrada">
+                            100% Natural
+                        </div>
+                    </div>
+                    <h3>Deslizamiento de entrada</h3>
+                    <p>Combina desplazamiento horizontal (<code>translateX</code>) y opacidad.</p>
+                    <button type="button" class="btn-cta" data-reiniciar="fxAnimEntrada">Repetir animación</button>
+                </article>
+
+                <!-- Animación 3: Pulso nutricional -->
+                <article class="fx-tarjeta">
+                    <div class="fx-escenario">
+                        <div id="fxAnimPulso" class="fx-objeto fx-pulso">
+                            <img src="img/iconos/heart-pulse-blanco.svg" alt="Corazón saludable" width="40" height="40">
+                        </div>
+                    </div>
+                    <h3>Pulso cardiovascular</h3>
+                    <p>Cambia la escala y la sombra de forma rítmica.</p>
+                    <button type="button" class="btn-cta" data-reiniciar="fxAnimPulso">Repetir animación</button>
+                </article>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2: TRANSICIONES AL PASAR EL CURSOR (HOVER) -->
+        <section class="panel">
+            <h2>2. Transiciones y Transformaciones (:hover)</h2>
+            <p class="texto-centro">Pasa el cursor (o toca en móvil) sobre cada tarjeta para activar la transición.</p>
+
+            <div class="grid-3">
+                <div class="fx-hover-card fx-hover-zoom">
+                    <h3>Escala suave</h3>
+                    <p>Aumenta su tamaño con <code>transform: scale(1.06)</code> en 0.4s.</p>
+                </div>
+                <div class="fx-hover-card fx-hover-giro">
+                    <h3>Inclinación y color</h3>
+                    <p>Cambia de fondo y rota ligeramente con <code>rotate(-2deg)</code>.</p>
+                </div>
+                <div class="fx-hover-card fx-hover-elevacion">
+                    <h3>Elevación con borde</h3>
+                    <p>Se eleva con <code>translateY(-8px)</code> y resalta el borde inferior.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: TRANSICIÓN CONTROLADA POR EVENTO JS (transitionend) -->
+        <section class="panel">
+            <h2>3. Transición con Evento JavaScript (<code>transitionend</code>)</h2>
+            <p class="texto-centro">Haz clic en el botón para activar la transición de ancho y color; el sistema registrará el tiempo exacto al finalizar.</p>
+
+            <div class="fx-evento-contenedor">
+                <div class="fx-pista">
+                    <div id="fxCajaEvento" class="fx-caja-evento">Meta nutricional</div>
+                </div>
+
+                <div class="acciones">
+                    <button type="button" id="fxBtnEvento" class="btn-cta">Activar transición</button>
+                </div>
+
+                <ul id="fxRegistro" class="fx-registro" aria-live="polite"></ul>
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página con información, enlaces internos y botones a redes sociales -->
+    <footer class="pie">
+        <div class="contenedor">
+            <div class="pie-grid">
+                <div>
+                    <h3>NutriVida</h3>
+                    <p>Catálogo de salud y bienestar con recetas saludables, información nutricional y control de alérgenos.</p>
+                </div>
+                <div>
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="catalogo.html">Catálogo de Recetas</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="vida-saludable.html">Vida saludable</a></li>
+                        <li><a href="efectos.html">Efectos CSS</a></li>
+                        <li><a href="flexbox-mensajes.html">Consejos saludables</a></li>
+                        <li><a href="flexbox-frutas.html">Frutas y alimentos saludables</a></li>
+                        <li><a href="flexbox-rutinas.html">Rutinas de ejercicio en video</a></li>
+                        <li><a href="contacto.html">Contacto y Alergias</a></li>
+                        <li><a href="reclamos.html">Libro de Reclamaciones</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Síguenos</h3>
+                    <div class="redes">
+                        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><img src="img/iconos/facebook-blanco.svg" alt="" width="20" height="20"></a>
+                        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/iconos/instagram-blanco.svg" alt="" width="20" height="20"></a>
+                        <a href="https://youtube.com" target="_blank" rel="noopener" aria-label="YouTube"><img src="img/iconos/youtube-blanco.svg" alt="" width="20" height="20"></a>
+                    </div>
+                </div>
+            </div>
+            <p class="derechos">&copy; 2026 NutriVida. Proyecto Taller de Programación Web.</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>

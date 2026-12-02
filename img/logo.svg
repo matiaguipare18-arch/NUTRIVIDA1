@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Logo NutriVida">
+  <circle cx="24" cy="24" r="23" fill="#2E9358"/>
+  <path d="M10 25h28a14 14 0 0 1-28 0z" fill="#fff"/>
+  <path d="M24 23c-1-8 3-13 11-14 1 8-3 13-11 14z" fill="#FBD38D"/>
+  <path d="M24 23c0-6-3-10-9-11-1 6 3 10 9 11z" fill="#B9E4BE"/>
+</svg>

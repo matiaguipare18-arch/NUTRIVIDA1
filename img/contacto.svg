@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="Ilustración de un sobre con una hoja">
+  <rect width="480" height="300" fill="#2F4A3B"/>
+  <circle cx="400" cy="40" r="110" fill="#fff" opacity=".10"/>
+  <ellipse cx="240" cy="248" rx="150" ry="14" fill="#000" opacity=".18"/>
+  <rect x="110" y="86" width="260" height="160" rx="14" fill="#E3EEDF"/>
+  <path d="M110 100l130 90 130-90" fill="none" stroke="#2E9358" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="240" cy="86" r="34" fill="#2E9358"/>
+  <path d="M240 98c-4-20 6-32 24-34 2 20-6 32-24 34z" fill="#FBD38D"/>
+  <path d="M240 98c0-14-8-22-20-24-2 14 6 22 20 24z" fill="#B9E4BE"/>
+</svg>
